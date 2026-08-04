@@ -4,4 +4,10 @@
 <BODY>
 <h1>Hello world</h1>
 </body>
+<!DOCTYPE HTML>
+<HEAD><TITLE>SAMPLE</TITLE>
+</HEAD>
+<BODY>
+<h1>Hello world</h1>
+</body>
 </html>
